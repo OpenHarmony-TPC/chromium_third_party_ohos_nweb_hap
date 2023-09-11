@@ -1,9 +1,0 @@
-**/.preview
-**/build
-/.deveco
-/.idea
-/entry/libs/
-/entry/src/main/resources/rawfile/
-/local.properties
-/node_modules
-/.hvigor

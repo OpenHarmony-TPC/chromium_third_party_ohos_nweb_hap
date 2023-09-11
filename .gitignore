@@ -1,4 +1,10 @@
-.hvigor/
+**/.preview
+**/build
+/.deveco
+/.idea
+/entry/libs/
+/entry/src/main/resources/rawfile/
+/local.properties
+/node_modules
+/.hvigor
 entry/build/
-entry/libs/
-entry/src/main/resources/rawfile/
