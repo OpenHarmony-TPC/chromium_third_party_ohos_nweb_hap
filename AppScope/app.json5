@@ -2,8 +2,8 @@
   "app": {
     "bundleName": "com.ohos.nweb",
     "vendor": "ohos",
-    "versionCode": 40102500,
-    "versionName": "4.1.2.5",
+    "versionCode": 40102502,
+    "versionName": "4.1.2.5sp2",
     "icon": "$media:app_icon",
     "label": "$string:app_name",
     "distributedNotificationEnabled": true,
