@@ -1,0 +1,31 @@
+import("//build/config/ohos/config.gni")
+import("//huawei/build/hap/hap.gni")
+import("//ui/base/ui_features.gni")
+
+assert(enable_ohos_nweb_hap)
+
+ohos_hap("ohos_nweb_hap") {
+  output = "$root_out_dir/ohos_nweb.hap"
+
+  entry_libs = [
+    "libnweb_render.so",
+    "libweb_engine.so",
+  ]
+
+  entry_raw_resources = [
+    "chrome_100_percent.pak",
+    "icudtl.dat",
+    "locales/zh-CN.pak",
+    "locales/en-US.pak",
+    "resources.pak",
+    "snapshot_blob.bin",
+  ]
+  if (enable_hidpi) {
+    entry_raw_resources += [ "chrome_200_percent.pak" ]
+  }
+
+  deps = [
+    "//cef:libweb_engine",
+    "//ohos_nweb:libnweb_render",
+  ]
+}
