@@ -1,5 +1,5 @@
 import("//build/config/ohos/config.gni")
-import("//huawei/build/hap/hap.gni")
+import("//ohos/build/hap/hap.gni")
 import("//ui/base/ui_features.gni")
 
 assert(enable_ohos_nweb_hap)
