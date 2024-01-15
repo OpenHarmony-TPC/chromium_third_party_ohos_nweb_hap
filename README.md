@@ -6,4 +6,4 @@
 此仓不支持单独编译，开发者无需关注此仓，只需在门禁构建产物中获取Hap包即可。
 
 ## 相关仓
-[chromium_src](https://gitee.com/openharmony-sig/chromium_src/blob/master/README_ZH.md)
+[chromium_src](https://gitee.com/openharmony-sig/chromium_src/blob/master)
