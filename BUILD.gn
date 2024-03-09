@@ -10,6 +10,7 @@ ohos_hap("ohos_nweb_hap") {
   entry_libs = [
     "libnweb_render.so",
     "libweb_engine.so",
+    "libchrome_crashpad_handler.so",
   ]
 
   entry_raw_resources = [
@@ -26,6 +27,7 @@ ohos_hap("ohos_nweb_hap") {
 
   deps = [
     "//cef:libweb_engine",
+    "//components/crash/core/app:chrome_crashpad_handler_named_as_so",
     "//ohos_nweb:libnweb_render",
   ]
 }
