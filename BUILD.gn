@@ -27,7 +27,7 @@ ohos_hap("ohos_nweb_hap") {
 
   deps = [
     "//cef:libweb_engine",
-    "//components/crash/core/app:chrome_crashpad_handler_named_as_so",
+    "//components/crash/core/app:chrome_crashpad_handler",
     "//ohos_nweb:libnweb_render",
   ]
 }
