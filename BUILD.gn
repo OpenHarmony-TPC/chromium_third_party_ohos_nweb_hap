@@ -1,6 +1,13 @@
 import("//build/config/ohos/config.gni")
+import("//build/ohos/jinja2.gni")
 import("//huawei/build/hap/hap.gni")
 import("//ui/base/ui_features.gni")
+
+if (defined(ohos_nweb_ex) && ohos_nweb_ex) {
+  import("//ohos_nweb_ex/build/config/packages.gni")
+} else {
+  import("//build/config/ohos/packages.gni")
+}
 
 assert(enable_ohos_nweb_hap)
 
@@ -8,9 +15,9 @@ ohos_hap("ohos_nweb_hap") {
   output = "$root_out_dir/ohos_nweb.hap"
 
   entry_libs = [
-    "libnweb_render.so",
-    "libweb_engine.so",
-    "libchrome_crashpad_handler.so",
+    "libarkweb_render.so",
+    "libarkweb_engine.so",
+    "libarkweb_crashpad_handler.so",
   ]
 
   entry_raw_resources = [
@@ -26,8 +33,29 @@ ohos_hap("ohos_nweb_hap") {
   }
 
   deps = [
-    "//cef:libweb_engine",
-    "//components/crash/core/app:chrome_crashpad_handler",
-    "//ohos_nweb:libnweb_render",
+  ":arkwebcore_hap_app_json5",
+  "//cef:libarkweb_engine",
+  "//components/crash/core/app:arkweb_crashpad_handler",
+  "//ohos_nweb:libarkweb_render",
   ]
+}
+
+action("arkwebcore_hap_app_json5") {
+  script = "//build/ohos/reverse_copy.py"
+  sources = [ "$target_gen_dir/app.json5" ]
+  outputs = [ "$target_gen_dir/dummy.txt" ]
+  public_deps = [ ":generate_app_json5" ]
+
+  target_ = rebase_path(root_build_dir +
+    "/../../third_party/ohos_nweb_hap/AppScope/app.json5")
+  args = [
+   "--source=" + rebase_path("$target_gen_dir/app.json5", root_build_dir),
+   "--target=" + target_,
+   "--dummy=" + rebase_path("$target_gen_dir/dummy.txt", root_build_dir)
+  ]
+}
+generate_file_with_jinja2("generate_app_json5") {
+  input = "AppScope/app.json5.template"
+  output = "$target_gen_dir/app.json5"
+  variables = [ "ohos_package_name=$ohos_package_name" ]
 }
