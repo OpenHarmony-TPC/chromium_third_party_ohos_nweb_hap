@@ -18,6 +18,7 @@ ohos_hap("ohos_nweb_hap") {
     "libarkweb_render.so",
     "libarkweb_engine.so",
     "libarkweb_crashpad_handler.so",
+    "libffmpeg.so",
   ]
 
   entry_raw_resources = [
