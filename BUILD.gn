@@ -24,8 +24,12 @@ ohos_hap("ohos_nweb_hap") {
   entry_raw_resources = [
     "chrome_100_percent.pak",
     "icudtl.dat",
-    "locales/zh-CN.pak",
+    "locales/bo-CN.pak",
     "locales/en-US.pak",
+    "locales/ug.pak",
+    "locales/zh-CN.pak",
+    "locales/zh-TW.pak",
+    "locales/zh-HK.pak",
     "resources.pak",
     "snapshot_blob.bin",
   ]
