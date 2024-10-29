@@ -1,6 +1,6 @@
 {
   "app": {
-    "bundleName": "com.ohos.nweb",
+    "bundleName": "{{ ohos_package_name }}",
     "vendor": "ohos",
     "versionCode": 500010501,
     "versionName": "5.0.0.105sp1",
