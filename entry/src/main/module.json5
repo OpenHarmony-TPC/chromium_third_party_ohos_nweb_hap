@@ -7,7 +7,11 @@
     "deviceTypes": [
       "default",
       "tablet",
+      "2in1",
+      "wearable",
+      "tv",
     ],
+    "compressNativeLibs": true,
     "deliveryWithInstall": true,
     "installationFree": false,
     "pages": "$profile:main_pages",
