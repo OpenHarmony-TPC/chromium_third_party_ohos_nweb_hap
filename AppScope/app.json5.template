@@ -3,7 +3,7 @@
     "bundleName": "{{ ohos_package_name }}",
     "vendor": "ohos",
     "versionCode": 510005900,
-    "versionName": "5.1.0.59",
+    "versionName": "5.1.0.60",
     "icon": "$media:app_icon",
     "label": "$string:app_name",
     "distributedNotificationEnabled": true
