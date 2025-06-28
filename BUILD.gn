@@ -83,6 +83,7 @@ ohos_hap("ohos_nweb_hap") {
   if (build_watch) {
     entry_raw_resources += [
       "locales/ar.pak",
+      "locales/be.pak",
       "locales/bg.pak",
       "locales/bn.pak",
       "locales/cs.pak",
@@ -106,6 +107,8 @@ ohos_hap("ohos_nweb_hap") {
       "locales/it.pak",
       "locales/ja.pak",
       "locales/ka.pak",
+      "locales/kk.pak",
+      "locales/km.pak",
       "locales/ko.pak",
       "locales/lt.pak",
       "locales/lv.pak",
@@ -126,6 +129,7 @@ ohos_hap("ohos_nweb_hap") {
       "locales/th.pak",
       "locales/tr.pak",
       "locales/uk.pak",
+      "locales/uz.pak",
       "locales/vi.pak",
       "locales/zh-CN.pak",
       "locales/zh-TW.pak",
