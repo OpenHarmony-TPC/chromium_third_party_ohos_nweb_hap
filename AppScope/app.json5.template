@@ -2,8 +2,8 @@
   "app": {
     "bundleName": "{{ ohos_package_name }}",
     "vendor": "ohos",
-    "versionCode": 600004500,
-    "versionName": "6.0.0.45",
+    "versionCode": 600004600,
+    "versionName": "6.0.0.46",
     "icon": "$media:app_icon",
     "label": "$string:app_name",
     "distributedNotificationEnabled": true
