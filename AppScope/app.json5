@@ -3,7 +3,7 @@
     "bundleName": "com.ohos.nweb",
     "vendor": "ohos",
     "versionCode": 500007301,
-    "versionName": "5.0.0.73sp1",
+    "versionName": "5.0.0.73sp2",
     "icon": "$media:app_icon",
     "label": "$string:app_name",
     "distributedNotificationEnabled": true
