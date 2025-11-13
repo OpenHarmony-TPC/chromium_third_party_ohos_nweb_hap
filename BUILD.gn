@@ -138,7 +138,18 @@ ohos_hap("ohos_nweb_hap") {
   } else {
     entry_raw_resources += [
       "locales/bo-CN.pak",
+      "locales/de.pak",
+      "locales/en-GB.pak",
       "locales/en-US.pak",
+      "locales/id.pak",
+      "locales/it.pak",
+      "locales/lo.pak",
+      "locales/ms.pak",
+      "locales/my.pak",
+      "locales/pl.pak",
+      "locales/pt-PT.pak",
+      "locales/th.pak",
+      "locales/tr.pak",
       "locales/ug.pak",
       "locales/zh-CN.pak",
       "locales/zh-TW.pak",
